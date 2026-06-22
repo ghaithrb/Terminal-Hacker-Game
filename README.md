@@ -6,6 +6,10 @@ Legendary Hacker Terminal is an interactive hacking simulation game developed by
 
 The game simulates a real cybersecurity hacking environment where players must use terminal commands to complete missions and progress through levels.
 
+## Live demo 
+https://terminal-hacker-game.vercel.app
+
+
 ## 🎮 Game Features
 
 ✅ 20 Levels  
